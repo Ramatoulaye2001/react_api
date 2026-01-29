@@ -1,0 +1,99 @@
+{
+  "utilisateurs": [
+    {
+      "id": "0877",
+      "nomUtilisateur": "ramatoulaye",
+      "email": "TEST@gmail.com",
+      "motDePasse": "1234567",
+      "motDePasseConfirmation": "1234567"
+    },
+    {
+      "id": "37aa",
+      "nomUtilisateur": "John",
+      "emailUtilisateur": "johndoe@yahoo.com",
+      "motDePasse": "àç_è-('",
+      "dateCreation": "2026-01-15T09:30:23.957Z"
+    },
+    {
+      "id": "132a",
+      "nomUtilisateur": "oumar",
+      "emailUtilisateur": "omar@gmail.com",
+      "motDePasse": "&é\"'(-è_",
+      "dateCreation": "2026-01-15T09:41:03.512Z"
+    },
+    {
+      "id": "fa81",
+      "nomUtilisateur": "donne",
+      "emailUtilisateur": "donne@gmail.com",
+      "motDePasse": "12345678",
+      "dateCreation": "2026-01-15T14:24:53.073Z"
+    },
+    {
+      "id": "7393",
+      "nomUtilisateur": "donne",
+      "emailUtilisateur": "a@gmail.com",
+      "motDePasse": "12345678",
+      "dateCreation": "2026-01-15T18:12:25.582Z"
+    },
+    {
+      "id": "000f",
+      "nomUtilisateur": "Rama",
+      "emailUtilisateur": "rama@gmail.com",
+      "motDePasse": "87654321",
+      "dateCreation": "2026-01-15T18:15:30.682Z"
+    },
+    {
+      "id": "63fa",
+      "nomUtilisateur": "Doe",
+      "emailUtilisateur": "doe@gmail.com",
+      "motDePasse": "12345678",
+      "dateCreation": "2026-01-19T10:27:24.782Z"
+    },
+    {
+      "id": "7876",
+      "nomUtilisateur": "Bella dia",
+      "emailUtilisateur": "b@gmail.com",
+      "motDePasse": "12345678",
+      "dateCreation": "2026-01-19T10:29:10.804Z"
+    },
+    {
+      "id": "0ab8",
+      "nomUtilisateur": "hawa dia",
+      "emailUtilisateur": "h@gmail.com",
+      "motDePasse": "azertyu",
+      "dateCreation": "2026-01-19T10:35:38.097Z"
+    },
+    {
+      "id": "30dc",
+      "nomUtilisateur": "paul",
+      "emailUtilisateur": "p@gmail.com",
+      "motDePasse": "azertyu",
+      "dateCreation": "2026-01-19T15:15:53.516Z"
+    },
+    {
+      "id": "4bbd",
+      "nomUtilisateur": "amadou",
+      "emailUtilisateur": "ab@gmail.com",
+      "motDePasse": "123456",
+      "dateCreation": "2026-01-19T15:17:44.572Z"
+    },
+    {
+      "id": "7548",
+      "nomUtilisateur": "souad",
+      "emailUtilisateur": "souad@gmail.com",
+      "motDePasse": "12345678",
+      "dateCreation": "2026-01-29T13:39:33.740Z"
+    }
+  ],
+  "publication": [
+    {
+      "id": "e7d4",
+      "contenu": "Hello Safe",
+      "imageUrl": "https://images.pexels.com/photos/11556009/pexels-photo-11556009.jpeg",
+      "auteurNom": "ramatoulaye",
+      "datePublication": "2026-01-19T15:21:02.472Z",
+      "likes": 3,
+      "commentaires": []
+    }
+  ]
+}
